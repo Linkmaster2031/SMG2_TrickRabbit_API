@@ -1,0 +1,7 @@
+{
+  "Name": "TrickRabbit API",
+  "Author": "gaimerI17",
+  "Description": "API for TrickRabbit related objects.",
+  "APIId": "TrickRabbit_API",
+  "SupportedGames": [ "SB4" ]
+}
