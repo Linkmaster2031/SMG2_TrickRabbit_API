@@ -4,6 +4,7 @@
 #include "Game/Util/NerveUtil.h"
 #include "Game/Util/PlayerUtil.h"
 #include "RabbitUtility.h"
+#include "syati.h"
 
 namespace {
 static WalkerStateRunawayParam sDefaultParam;
